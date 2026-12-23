@@ -1,0 +1,4 @@
+﻿-r ../backend/requirements.txt
+pandas==3.1.2
+pyarrow==26.0.1
+numba==0.68.1

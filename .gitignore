@@ -1,0 +1,55 @@
+# Python environments
+.venv/
+venv/
+env/
+
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Historical and generated data
+data/
+*.parquet
+*.csv
+*.duckdb
+*.db
+*.sqlite
+*.zip
+
+# Trained models
+models/
+checkpoints/
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.onnx
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Frontend
+node_modules/
+.next/
+dist/
+build/
+
+# Logs and results
+logs/
+*.log
+outputs/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+*.err

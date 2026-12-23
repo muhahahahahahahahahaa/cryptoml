@@ -1,0 +1,37 @@
+﻿<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CryptoML · Training monitor</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/dashboard.css">
+<header><div><strong><span class="logo">∿</span> CryptoML</strong><span class="divider">/</span>Training monitor</div>
+<div class="header-right"><span class="tag">LOCAL · READ ONLY</span><time id="clock"></time></div></header>
+<main>
+<div class="heading"><div><small>EXPERIMENT &nbsp; / &nbsp; BASELINE_V1</small><h1>Training overview</h1></div>
+<div><span id="status" class="pill">Connecting</span> <span id="pid"></span></div></div>
+<div id="notice" role="status"></div>
+<div class="grid">
+<section class="wide hero"><div class="row"><h2>Overall progress</h2><span id="refresh"></span></div>
+<div id="progress">Checking local artifacts…</div><div id="phases"></div></section>
+<section class="session"><h2>Training session</h2><div id="session"></div></section>
+</div>
+<div id="hardware"></div>
+<div class="grid">
+<section class="wide"><div class="row"><h2>Checkpoint history</h2><span>Completed runs · wall time</span></div><div id="history"></div></section>
+<section><div class="row"><h2>System history</h2><span><b>CPU</b> / <em>RAM</em></span></div><div id="system"></div></section>
+</div>
+<div class="grid">
+<section><h2>Model progress</h2><div id="models"></div></section>
+<section><h2>Dataset progress</h2><div id="datasets"></div></section>
+<section><h2>Average fit duration</h2><div id="duration"></div></section>
+</div>
+<section><div class="row"><h2>Fold timeline</h2><select id="phase" aria-label="Experiment"><option value="primary">Primary</option><option value="matched">Matched</option><option value="weighted">Uniqueness weighted</option></select></div>
+<div class="scroll" id="timeline"></div>
+<p class="legend"><b>● Completed</b> &nbsp; <em>● Estimated now</em> &nbsp; <span class="warn">● Invalid</span> &nbsp; <span class="bad">● Failed</span> &nbsp; ○ Pending &nbsp; · Unscheduled</p></section>
+<section><div class="row"><h2>Validation leaderboard</h2><select id="view" aria-label="Dataset"></select></div>
+<p id="scope"></p><div id="loss"></div><div id="scores" class="scroll"></div>
+<p>Primary runs only. Equal weight per common fold. Positive Δ means lower loss than the prior. Unknown indicates an unpublished metric.</p></section>
+<section><div class="row"><h2>Recent activity</h2><span>Newest first</span></div><div class="scroll" id="events"></div></section>
+<footer>127.0.0.1:8010 &nbsp; / &nbsp; Resources every 5s · Checkpoints every 15s · Local time &nbsp; / &nbsp; No holdout data</footer>
+</main><script src="/dashboard.js"></script></html>
